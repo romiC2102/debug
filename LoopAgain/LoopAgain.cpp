@@ -2,7 +2,6 @@
 
 int main()
 {
-	// can't be unsigned, need to reach 0
 	int size = 0;
 
 	int t1 = 0, t2 = 1;
